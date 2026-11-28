@@ -2,7 +2,7 @@
 
 # 🪶 Пушкин и Лермонтов в цифрах
 
-**Чем различаются стихи двух поэтов, если читать их не глазами, а Python'ом?**
+**Чем различаются стихи двух поэтов, если читать их не глазами, а Python'ом и NLP-инструментами?**
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebook-F37626?logo=jupyter&logoColor=white)
