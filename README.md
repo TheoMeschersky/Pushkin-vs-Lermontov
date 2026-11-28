@@ -10,7 +10,6 @@
 ![pymorphy3](https://img.shields.io/badge/NLP-pymorphy3-6A5ACD)
 ![Язык](https://img.shields.io/badge/язык-русский-blue)
 
-*Итоговый проект по Python · НИУ ВШЭ · Data Culture · гуманитарный трек*
 
 </div>
 
